@@ -1,3 +1,3 @@
 # Descriptif
 
-Dossier l'exercice 3
+Dossier d'exercice 3
