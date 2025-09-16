@@ -1,3 +1,3 @@
 # Descriptif
 
-Fichiers pour l'exercice 3
+Dossier l'exercice 3
